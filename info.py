@@ -21,7 +21,7 @@ BOT_TOKEN = str(getenv("BOT_TOKEN", "7506123133:AAG9j2awsRII_Qkr_FQzFocjnVvUjl78
 MONGO_DB = str(
     getenv(
         "MONGO_DB",
-        "mongodb+srv://vijayk55059:NCsjctTsbuCRNCzR@cluster0.ajicvrt.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+        "Mongodb Url",
     )
 )
 DEF_CAP = str(
@@ -30,4 +30,5 @@ DEF_CAP = str(
         "<b><a href='https://t.me/Deendayal_Hindi_Movies'>{file_name} Telegram : @Noobflix_Filter_Bot\n\nForward the file before Downloading.</a></b>",
     )
 )
+
 
